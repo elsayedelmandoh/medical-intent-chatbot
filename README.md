@@ -19,6 +19,10 @@ the terminal or on a Streamlit page.
 - [Contributing](#contributing)
 - [Author](#author)
 
+## Demo
+
+Also on YouTube: [Medical intent chatbot — a 27-second demo](https://youtu.be/5RLOEWKZHGw).
+
 ## Overview
 
 `intents.json` holds 19 tags: three conversational ones (`greeting`, `goodbye`, `thanks`)
