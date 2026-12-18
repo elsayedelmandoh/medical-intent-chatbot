@@ -99,6 +99,8 @@ You can also run it locally with the steps below.
 
 ![The browser demo answering a medication question: intent medical_info_1, confidence 100%](docs/assets/browser-demo.png)
 
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/medical-intent-bot-accuracy-under-rephrasing - leave-one-out accuracy of the shipped network against two TF-IDF baselines on the 29 patterns, plus its accuracy under small rewordings, run on Kaggle.
+
 ## Install
 
 Python 3.10 or newer. On a machine without a GPU, take the CPU build of torch:
